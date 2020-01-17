@@ -1,15 +1,15 @@
 1.Overview
 ===
-CSURToolBox是CSUR2.0的重要辅助工具合集。主要有下面4个功能。<br>
-1. 提供一个UI辅助快速选择CSUR道路<br>
-2. 往游戏中加入了CSUR的偏移量，更方便选中道路（点选实际路面选中CSUR偏移路）<br>
-3. CSUR偏移路桥墩自动偏移<br>
-4. 车道平滑偏移<br>
+1. Provide a UI panel which makes it easy to find CSUR roads<br>
+2. Make it much easier to select roads with offsets on the map by clicking on road models instead of clicking on their center lines.<br>
+3. Pillars will be adjusted to the offsets when you are building elevated CSUR roads with offsets.<br>
+4. Smooth lane shifts<br>
 
-其余一些BUG的修复:<br>
-1. 当CSUR 8DR以上路作为地图出入口时，部分出入口只能用1个车道。<br>
-2. CSUR大路直接互相直连时，居民会停在直连路口。<br>
-3. 修复了TMPE道路连线时，无法读取部分CSUR路的车道连接点的问题。<br>
+CSUR Road Bug fixes:<br>
+
+1. Fixed lack of available lanes in some CSUR 8DR (and more lanes) roads as outside connections.<br>
+2. Fixed cims stopping on the intersections when directly connecting double-direction roads with different numbers of lanes. (e.g. 6DR & 8DR) (Not release yet)<br>
+3. Fixed lack of lane connectors when using TM:PE.<br>
 
 下面主要介绍一下CSUR UI的具体用法。<br>
 
