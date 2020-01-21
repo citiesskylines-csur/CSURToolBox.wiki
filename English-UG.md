@@ -96,7 +96,8 @@ To: `2R`, selects `1`, `2`; `2R4P`, selects `3P`, `4P`.
 
 ![4R = 2R 2R4](https://github.com/citiesskylines-csur/CSURToolBox/blob/master/Wiki/example1.png) 
 
-To connect a `4R` & `1R5P` with a `3R` & `2R5P`杩炴帴鏃?
+To connect a `4R` & `1R5P` with a `3R` & `2R5P`
+
 From: `4R`, selects `1`, `2`, `3`, `4`; `1R5P`, selects`5P`;
 
 To: `3R`, selects `1`, `2`, `3`; `2R5P`, selects `4P`, `5P`.
