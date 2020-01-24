@@ -108,7 +108,7 @@ To: `3R`, selects `1`, `2`, `3`; `2R5P`, selects `4P`, `5P`.
 
 These three buttons are shortcuts for modifying the selections in the lane panels.
 
-|Button|Name|Deescription|
+|Button|Name|Description|
 |:---:|:---:|:---:|
 |![duplicate](https://github.com/citiesskylines-csur/CSURToolBox/blob/master/Wiki/copy.png)|Duplicate|Duplicates selections from the **From** panel at the **bottom** to the **To** panel at the **top**.|
 |![swap](https://github.com/citiesskylines-csur/CSURToolBox/blob/master/Wiki/swap.png)|Swap|Swaps selections between from & to panels (reverses the module).|
