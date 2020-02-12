@@ -17,6 +17,7 @@ Bug fixes (as of 01/19/2020):
 2. Fixed cims stopping on intersections when directly connecting large two-way roads (>=8DR).
 3. Fixed lack of lane connectors when using TM:PE.
 4. Fix some too large junctions
+5. Fix CSUR road zone align issue
 
 ## 2. How to enable CSUR ToolBox
 
